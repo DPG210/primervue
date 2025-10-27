@@ -8,6 +8,8 @@ import MusicaComponent from './components/MusicaComponent.vue'
 import Ciclovida from "./components/CicloVida.vue"
 import DirectivasComponent from "./components/DirectivasComponent.vue"
 import ParImpar from "./components/ParImpar.vue"
+import PropiedadConmutada from "./components/PropiedadConmutada.vue"
+import MetodosFilters from "./components/MetodosFilters.vue"
 
 //UN ARRAY CON LAS RUTAS DE NAVEGACION
 const myRoutes=[
@@ -17,6 +19,8 @@ const myRoutes=[
     {path:"/ciclovida", component: Ciclovida},
     {path:"/directivas", component: DirectivasComponent},
     {path:"/parimpar", component: ParImpar},
+    {path:"/conmutada", component: PropiedadConmutada},
+    {path:"/filters", component: MetodosFilters}
 
 ]
 

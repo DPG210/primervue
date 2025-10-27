@@ -16,9 +16,9 @@
                 numero:0,
             }
         },
-        method:{
+        methods:{
             generarRandom(){
-                this.numero=(Math.random()*100)+1;
+                this.numero=parseInt((Math.random()*100)+1);
             }
         }
     }
